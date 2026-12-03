@@ -33,7 +33,7 @@ every finding to **MITRE ATT&CK**, extracts **IOCs**, gives a **risk score and v
 ## 🚀 Quick start
 
 ```bash
-git clone https://github.com/<your-username>/phish-triage.git
+git clone https://github.com/JoshiRamesh/phish-triage.git
 cd phish-triage
 python -m phish_triage samples/phish_credential_harvest.eml --no-enrich
 ```
