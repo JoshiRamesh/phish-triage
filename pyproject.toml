@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "phish-triage"
+version = "1.0.0"
+description = "SOC Level 1 phishing email triage tool: SPF/DKIM/DMARC, URL & attachment analysis, MITRE ATT&CK mapping"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Ramesh Joshi"}]
+keywords = ["phishing", "soc", "blue-team", "email-security", "threat-detection", "mitre-attack", "dfir", "incident-response"]
+
+[project.scripts]
+phish-triage = "phish_triage.cli:main"
+
+[tool.setuptools]
+packages = ["phish_triage"]
