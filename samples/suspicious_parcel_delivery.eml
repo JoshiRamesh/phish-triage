@@ -1,0 +1,18 @@
+Return-Path: <notify@parcel-alerts.example>
+Received:
+ from mail.parcel-alerts.example ([198.51.100.77]) by mx.company.example
+Authentication-Results: mx.company.example; spf=pass
+ smtp.mailfrom=parcel-alerts.example; dkim=none; dmarc=none
+From: Parcel Alerts <notify@parcel-alerts.example>
+To: ramesh@company.example
+Subject: Delivery attempt failed - reschedule your parcel
+Date: Wed, 02 Dec 2026 14:05:00 +0000
+Message-ID: <p-551@parcel-alerts.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Dear Customer,
+
+We could not deliver your parcel. Please reschedule within 24 hours: https://=
+tinyurl.com/resched-parcel
